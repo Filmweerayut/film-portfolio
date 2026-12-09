@@ -14,13 +14,13 @@
   "about": {
     "heading": "ABOUT",
     "title": "Same person,\ndifferent dimension.",
-    "body": "[ข้อความตัวอย่าง] แนะนำตัวสั้น ๆ ที่นี่ — เล่าว่าคุณเป็นใคร ทำงานออกแบบแบบไหน และใช้ AI ในงานสร้างสรรค์อย่างไร\n\n[ข้อความตัวอย่าง] ใส่ประสบการณ์ การศึกษา หรือแบรนด์ที่เคยร่วมงาน (แก้ไขได้ที่หน้า /admin)",
-    "skills": ["Graphic Design", "Branding", "AI Generation", "Visual Artwork", "Social Content"],
-    "tools": ["Photoshop", "Illustrator", "Figma", "Midjourney", "Stable Diffusion"]
+    "body": "Film (Weerayut Heatjang) กราฟิกดีไซเนอร์และ AI creative จากกรุงเทพฯ โฟกัสงานออกแบบตัวอักษร สิ่งพิมพ์ และโมชันกราฟิก\n\nSame person, different dimension — คนเดิม ในมิติที่ต่างออกไป",
+    "skills": ["Type Design", "Publication Design", "Motion Graphics", "Graphic Design", "AI Creative"],
+    "tools": ["Photoshop", "Illustrator", "After Effects", "InDesign", "Premiere Pro", "SketchUp"]
   },
   "contact": {
     "heading": "LET'S CREATE\nSOMETHING.",
-    "text": "สนใจร่วมงาน หรือสอบถามรายละเอียด ติดต่อได้ที่ (ข้อมูลตัวอย่าง)",
+    "text": "สนใจร่วมงาน หรือสอบถามรายละเอียด เขียนมาได้ที่อีเมลด้านล่าง",
     "email": "weitlaka@gmail.com",
     "socials": [
       { "label": "Instagram", "url": "#" },
