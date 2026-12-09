@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="th" class="static-dimension">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -8,11 +8,21 @@
   <meta property="og:title" content="FILM — Graphic Designer × AI Creative" />
   <meta property="og:image" content="images/og.jpg" />
   <meta name="theme-color" content="#0a0a0a" />
+  <meta name="color-scheme" content="dark" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='16' y='24' font-family='Impact,sans-serif' font-size='20' fill='white' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preload" as="image" href="images/character.webp" type="image/webp" />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@200;300;400;500;600&family=Caveat:wght@500&family=IBM+Plex+Sans+Thai:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+    }
+  }
+  </script>
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -27,9 +37,11 @@
     </nav>
   </header>
 
-  <!-- HERO -->
+  <!-- HERO. The character is a still image. Motion belongs to the canvas behind it. -->
   <section class="hero">
     <div class="hero-bg" aria-hidden="true"></div>
+    <canvas id="dimension" class="dimension" aria-hidden="true"></canvas>
+    <div class="hero-veil" aria-hidden="true"></div>
     <div class="hero-inner">
       <div class="hero-copy">
         <h1 class="hero-title">
@@ -41,7 +53,7 @@
       </div>
 
       <figure class="hero-character">
-        <img src="images/character.webp" alt="FILM character" data-bind-src="hero.character" fetchpriority="high" />
+        <img src="images/character.webp" width="615" height="1400" alt="FILM character" data-bind-src="hero.character" fetchpriority="high" />
         <figcaption class="script" data-bind="hero.script">Same Person<br>Different<br>Dimension.</figcaption>
       </figure>
 
@@ -128,6 +140,7 @@
     </div>
   </div>
 
+  <script type="module" src="js/scene.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

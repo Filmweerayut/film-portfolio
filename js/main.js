@@ -1,4 +1,5 @@
-/* FILM portfolio — content is loaded from /content/*.json (edited via /admin) */
+/* FILM portfolio — content is loaded from content/*.json (edited via /admin).
+   Scrolling is native. Do not bind wheel or touch listeners that call preventDefault. */
 (function () {
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -74,7 +75,11 @@
     renderGrid(cat);
   }
   cats.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) setCat(b.dataset.cat); });
-  $("#viewAll").addEventListener("click", () => { setCat(""); grid.scrollIntoView({ behavior: "smooth", block: "start" }); });
+  $("#viewAll").addEventListener("click", () => {
+    setCat("");
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    grid.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  });
 
   /* ---------- Lightbox ---------- */
   const lb = $("#lightbox");

@@ -28,7 +28,7 @@ content:
             label: "หมวดหมู่"
             type: select
             options:
-              values: ["Visual Artwork", "AI Generation", "Branding", "Poster", "Social Media", "Other"]
+              values: ["Visual Artwork", "Type Design", "Publication", "Motion", "Branding", "AI Generation", "Poster", "Social Media", "Other"]
           - name: year
             label: "ปี"
             type: string
